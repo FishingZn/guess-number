@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="gess number/gess number.vcxproj" Id="222a05c6-a8c7-4c6c-b9f1-d20506994fc1" />
+</Solution>
